@@ -1,0 +1,16 @@
+@baseUrl = http://localhost:8000
+@item_id = 123
+tags = ["python", "fastapi", "ai"]
+
+### Получить элемент по ID
+GET {{baseUrl}}/items/{{item_id}}
+Accept: application/json
+
+
+### Обновить элемент по ID
+PUT {{baseUrl}}/items/{{item_id}}
+Accept: application/json
+
+###
+GET {{baseUrl}}/items/?tags=python&tags=fastapi&tags=ai
+Accept: application/json

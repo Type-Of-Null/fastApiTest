@@ -1,0 +1,30 @@
+[project]
+name = "fastapi-test"
+version = "0.1.0"
+description = "FastAPI test project"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi[standard]",
+    "uvicorn[standard]",
+    "sqlalchemy",
+    "pydantic",
+    "python-dotenv",
+    "databases[sqlite]",
+    "asyncpg>=0.30.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx",
+    "ruff",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["fastapi_test"]
